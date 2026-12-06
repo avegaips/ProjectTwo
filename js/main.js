@@ -7,7 +7,7 @@ themeBtn.addEventListener("click", () => {
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
 });
-
+//Card HTML function to generate the HTML for each item in the items array
 function cardHTML(item) {
     return `
         <div class="col-12 md:col-6 lg:col-4">
