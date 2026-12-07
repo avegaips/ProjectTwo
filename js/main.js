@@ -1,19 +1,20 @@
 const themeBtn = document.querySelector("#themeBtn");
-
-themeBtn.addEventListener("click", () => {
-    const root = document.documentElement;
-    const goDark = root.getAttribute("data-bs-theme") !== "dark";
-    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
-    themeBtn.setAttribute("aria-pressed", goDark);
-});
+if (themeBtn){
+    themeBtn.addEventListener("click", () => {
+        const root = document.documentElement;
+        const goDark = root.getAttribute("data-bs-theme") !== "dark";
+        root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+        themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+        themeBtn.setAttribute("aria-pressed", goDark);
+    });
+}
 //Card HTML function to generate the HTML for each item in the items array
 function cardHTML(item) {
     return `
         <div class="col-12 md:col-6 lg:col-4">
             <div class="card h-100">
                 <div class="card-body d-flex flex-column">
-                    <h3 class="card-title">${item.title}</h3>
+                    <h2 class="card-title">${item.title}</h2>
                     <p class="card-text">(${item.category})</p>
                     <img class="rounded-5" src="${item.image || 'images/placeholder.jpg'}" alt="${item.title}">
                     <p class="card-text">${item.description || ''}</p>
@@ -54,10 +55,25 @@ if (recipeList) {
 }
 
 //Live Character Count for Contact Form
+
 const textArea = document.querySelector("#textArea");
 const charCount = document.querySelector("#charCount");
 
-textArea.addEventListener("input", () => {
-    charCount.textContent = textArea.value.length;
-});
+if (textArea && charCount) {
+    textArea.addEventListener("input", () => {
+        charCount.textContent = textArea.value.length;
+    });
+}
+//Hide Details/Ingredients Button on details page
 
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+if (note && noteBtn) {
+    noteBtn.addEventListener("click", () => {
+        const isHidden = note.classList.toggle("d-none");
+
+        noteBtn.textContent = isHidden ? "Show Ingredients" : "Hide Ingredients";
+        noteBtn.setAttribute("aria-expanded", !isHidden);
+    });
+}   
