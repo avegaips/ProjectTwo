@@ -27,24 +27,37 @@ function cardHTML(item) {
 }
 
 const recipeList = document.querySelector("#recipeList");
-recipeList.innerHTML = items.map(cardHTML).join("");
 
-const savedIds = [];
-const savedCount = document.querySelector("#savedCount");
+if (recipeList) {
+    recipeList.innerHTML = items.map(cardHTML).join("");
 
-recipeList.addEventListener("click", (event) => {
-    const btn = (event.target.closest(".save-btn"));
-    if (!btn) return;
 
-    const id = Number(btn.dataset.id);
-    const isSaved = btn.classList.toggle("is-saved");
-    btn.textContent = isSaved ? "Saved" : "Save";
-    btn.setAttribute("aria-pressed", isSaved);
+    const savedIds = [];
+    const savedCount = document.querySelector("#savedCount");
 
-    if (isSaved) {
-        savedIds.push(id);
-    } else {
-        savedIds.splice(savedIds.indexOf(id), 1);
-    }
-    savedCount.textContent = savedIds.length;
+    recipeList.addEventListener("click", (event) => {
+        const btn = (event.target.closest(".save-btn"));
+        if (!btn) return;
+
+        const id = Number(btn.dataset.id);
+        const isSaved = btn.classList.toggle("is-saved");
+        btn.textContent = isSaved ? "Saved" : "Save";
+        btn.setAttribute("aria-pressed", isSaved);
+
+        if (isSaved) {
+            savedIds.push(id);
+        } else {
+            savedIds.splice(savedIds.indexOf(id), 1);
+        }
+        savedCount.textContent = savedIds.length;
+    });
+}
+
+//Live Character Count for Contact Form
+const textArea = document.querySelector("#textArea");
+const charCount = document.querySelector("#charCount");
+
+textArea.addEventListener("input", () => {
+    charCount.textContent = textArea.value.length;
 });
+
