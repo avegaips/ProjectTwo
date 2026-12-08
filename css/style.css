@@ -34,6 +34,68 @@ h2{
     display: grid;
     grid-template-columns: 1fr;
 }
+:root {
+--bs-primary-base: light-dark(#FCF1F6, #8C7A9B);
+--bs-primary-bg: light-dark(#FCF1F6, #8C7A9B);
+--bs-primary-contrast: light-dark(#2e183f, #f0c0d6);
+--bs-primary-fg: light-dark(#5d4571, #FCF1F6);
+--bs-primary-border: light-dark(#8C7A9B, #5d4571);
+--bs-primary-subtle: light-dark(#F2D9E6, #5d4571);
+}
+.btn-solid.theme-primary {
+--bs-theme-bg: light-dark(#D8C2E0, #2e183f);
+--bs-theme-contrast: light-dark(#5d4571, #FCF1F6);
+--bs-theme-border: light-dark(#8C7A9B, #5d4571);
+    border: 1.5px solid;
+}
+body {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-fg);
+}
+.navbar {
+    background-color: var(--bs-primary-subtle);
+}
+.navbar-brand {
+    color:  var(--bs-primary-fg);
+}
+.nav-link {
+    color:  var(--bs-primary-fg);
+}
+.nav-link.active{
+    color: var(--bs-primary-contrast);
+}
+#count {
+    color: var(--bs-primary-fg);
+}
+.card {
+    background-color: var(--bs-primary-subtle);
+    color: var(--bs-primary-fg);
+    border-color: var(--bs-primary-border);
+    border: 1px solid;
+}
+.site-footer {
+    background-color: var(--bs-primary-subtle);
+    color: var(--bs-primary-fg);
+}
+.form-label {
+    color: var(--bs-primary-fg);
+}
+.sidebar{
+    background-color: var(--bs-primary-subtle);
+    color: var(--bs-primary-fg);
+}
+.btn-subtle{
+    background-color: var(--bs-primary-subtle);
+    color: var(--bs-primary-fg);
+}
+.accordion-header{
+    background-color: var(--bs-primary-subtle);
+    color: var(--bs-primary-fg);
+}
+.accordion-body{
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-fg);
+}
 @media (min-width:768px){
     .sidebar-details{
         display: grid;
