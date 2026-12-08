@@ -54,6 +54,7 @@ body {
 }
 .navbar {
     background-color: var(--bs-primary-subtle);
+    
 }
 .navbar-brand {
     color:  var(--bs-primary-fg);
