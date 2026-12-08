@@ -27,10 +27,10 @@
             <a class="nav-link" aria-current="page" href="index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active" href="contact.html">Contact</a>
+            <a class="nav-link" href="contact.html">Contact</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="detail.html">Featured</a>
+            <a class="nav-link active" href="detail.html">Featured</a>
           </li>
         </ul>
          <div class="mx-5">
@@ -41,25 +41,27 @@
     </dialog>
   </div>
 </nav>
-<main>
 
+<main>
+<div class="details-container m-5">
     <section class="pageTitle">
         <h1>Japanese-Style Purin Recipe</h1>
         <p>Widely known as Flan, Purin is a delicious, classic Japanese dessert that is sweet, creamy, and rich in flavour.</p>
             <img src="images/purin.jpg" class="d-block w-75 rounded-9 mx-auto" alt="Fluffy, golden brown pudding served on a white plate.">
     </section>
 
-    <section class="detail-grid md:col-8 ">
+  <div class="row g-4">
+    <div class="md:col-8">
         <h2>Ingredients</h2> 
         <div id="note">
-            </ul>
+            <ul>
                 <li>3 Large Eggs</li>
                 <li>140g Granulated Sugar (70g for Caramel, 70g for Custard)</li>
                 <li>400ml Whole Milk</li>
                 <li>100ml Heavy Cream</li>
                 <li>1/2 tsp Vanilla Extract (optional)</li>
                 <li>Caramel Sauce (sugar & water)</li>
-                <li>Mold, cup, or ramekin to shape the pudding</li>
+                <li>Molds, cups, or ramekins to shape the pudding</li>
             </ul>
         </div>
         <button type="button" id="noteBtn" class="btn-subtle theme-secondary m-5" aria-controls="note" aria-expanded="true">Hide Ingredients</button>
@@ -80,9 +82,67 @@
 
         <p>After your purin has chilled, it will be ready to eat! Enjoy with a dollup of blueberry jam, whipped cream, or strawberry slice on top!</p>
         <h3>Enjoy!</h3>
-    </section>
+    </div>
+     <div class="sidebar md:col-4 bg-primary">
+        <h1 class="text-center">Recipe Details</h1>
+           <section class="sidebar-details">
+            <div class="detail-row">
+                <h2>Prep Time:</h2>
+                <p>25 minutes</p>
+            </div>
+           <div class="detail-row">
+                <h2>Cook Time:</h2>
+                <p>35-45 minutes</p>
+            </div>
+            <div class="detail-row">
+                <h2>Total Time:</h2>
+                <p>3+ hours</p>
+            </div>
+           </section>
+            <div class="detail-row">
+                <h2>Date Published:</h2>
+                <p>Monday, December 7th, 2026</p>
+            </div>
+            <div class="detail-row">
+                <h2>Author: Mei Hashimoto</h2>
+                <img class="w-75 m-5" src="images/janeDoe.jpg">
+                <p>Mei Hashimoto is an experienced chef and baker who discovered her love for baking in her teen years. She owns and runs a small bakery in the heart of the city. She has always loved sharing her recipes with family and friends, and now publishes them online.</p>
+            </div>
+            <div class="detail-row">
+                <h2>Check our their socials!</h2>
+                <p>Instagram: @mei_bakes</p>
+                <p>YouTube: Mei Bakes</p>
+                <p>LinkedIn: @meihashimoto</p>
+            </div>
+     </div>
+    </div>
 
-    
-
+    <div class="accordion me-4 p-5">
+        <h4>FAQ</h4>
+        <details class="accordion-item" name="accordionExample">
+            <summary class="accordion-header">
+            Can I use brown sugar for the caramel?
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">
+            You can use brown sugar, however, it will give the caramel a different flavour and texture, so it is not recommended for this recipe.
+            </div>
+        </details>
+        <details class="accordion-item" name="accordionExample">
+            <summary class="accordion-header">
+            Can I make this sugar free?
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+            </summary>
+            <div class="accordion-body">
+            You may substitute the caramel with a store-bought sugar-free caramel, as artificial sweeteners (such as splenda) do not caramelize like sugar. For the pudding mixture, you can substitute the sugar with artificial sweeteners.
+            </div>
+        </details>
+    </div>
 
 </main>
+
+<footer class="site-footer theme-primary">
+  <p>Copyright 2026 Baker's Haven. All rights reserved.</p>
+</footer>
+
+</body>
