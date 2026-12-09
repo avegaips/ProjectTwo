@@ -1,4 +1,4 @@
-1. Image Credits: All images free and licensable, sourced from pexels.com
+1. Image Credits: All images free and licensable, sourced from pexels.com, strawberry sandwich photo from https://www.mob.co.uk/recipes/strawberry-sando
 2. Honest AI Tools Statement: Used to help code live character counter, referencing saved button counter code from Week 11 Walkthrough.
 3. Featured recipe sourced from: https://www.justonecookbook.com/custard-pudding/ and https://www.chopstickchronicles.com/purin-custard-pudding/
 4. Theme: Pastel pink and purple theme

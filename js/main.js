@@ -11,7 +11,7 @@ if (themeBtn){
 //Card HTML function to generate the HTML for each item in the items array
 function cardHTML(item) {
     return `
-        <div class="col-12 md:col-6 lg:col-4">
+        <div class="col-12 md:col-6 lg:col-3">
             <div class="card h-100">
                 <div class="card-body d-flex flex-column">
                     <h2 class="card-title">${item.title}</h2>
@@ -19,7 +19,7 @@ function cardHTML(item) {
                     <img class="rounded-5" src="${item.image || 'images/placeholder.jpg'}" alt="${item.title}">
                     <p class="card-text">${item.description || ''}</p>
                     <p class="card-text">Prep Time: ${item.prepTime || ''}</p>
-                    <p class="card-text">Flavour: ${item.flavour || ''}</p>
+                    <p class="card-text">Flavours: ${item.flavour || ''}</p>
                     <button type="button" class="btn-solid theme-primary mt-auto save-btn" 
                         data-id="${item.id}" aria-pressed="false">Save</button>
                 </div>
