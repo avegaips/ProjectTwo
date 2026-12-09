@@ -13,6 +13,7 @@ h1{
     font-family: Playfair;
 }
 h2{
+    font-family: Playfair;
     font-size: 25px;
 }
 .site-footer{
@@ -45,7 +46,7 @@ h2{
 .btn-solid.theme-primary {
 --bs-theme-bg: light-dark(#D8C2E0, #2e183f);
 --bs-theme-contrast: light-dark(#5d4571, #FCF1F6);
---bs-theme-border: light-dark(#8C7A9B, #5d4571);
+--bs-theme-border: light-dark (#5d4571, #FCF1F6);
     border: 1.5px solid;
 }
 body {
